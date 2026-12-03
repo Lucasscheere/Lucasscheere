@@ -2,7 +2,7 @@
 
 # 👋 Olá, eu sou o Lucas Scheere
 
-### Desenvolvedor Full Stack em formação | Spring Boot · React · Kotlin
+### Desenvolvedor Full Stack em formação
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-scheere/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lucasscheere)
@@ -70,15 +70,12 @@ Atualmente focado em evoluir como **Desenvolvedor Full Stack**, construindo proj
 > Monitor de recursos em tempo real para Linux desktop e Android, construído com Flutter e Go.  
 > `Flutter` · `Go`  `Desktop App`
 
-
 ---
 
-##  Atualmente
+###  [Open GT-1 Web Editor (contribuição)](https://github.com/Lucasscheere/open-gt1-web-editor)
+> Contribuição a um editor web open source para a pedaleira BOSS GT-1 (Web MIDI): cópia e troca de memórias com desfazer e editor de assigns CTL/EXP, com leitura e escrita ao vivo. Fork de [Torugo/open-gt1-web-editor](https://github.com/Torugo/open-gt1-web-editor). 🚧 Editor de assigns em validação.
+> `JavaScript` · `Web MIDI` · `GitHub Pages` · `Open Source`
 
--  Aprofundando conhecimentos em **Spring Boot + Kotlin** e **React+ Next**
--  Construindo projetos Full Stack para portfólio
--  Aberto a **oportunidades de emprego júnior** em desenvolvimento Full Stack
--  Me pergunte sobre: Java, Kotlin, Spring Boot, Flutter
 
 ---
 
