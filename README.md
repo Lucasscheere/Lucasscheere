@@ -35,9 +35,11 @@ Atualmente focado em evoluir como **Desenvolvedor Full Stack**, construindo proj
 ### [Open GT-1 Web Editor (contribuição)](https://github.com/Lucasscheere/open-gt1-web-editor)
 
 > Contribuição a um editor web open source para a pedaleira BOSS GT-1 (Web MIDI): cópia e troca de memórias com desfazer e editor de assigns CTL/EXP, com leitura e escrita ao vivo. Fork de [Torugo/open-gt1-web-editor](https://github.com/Torugo/open-gt1-web-editor). Editor de assigns em validação.  
+> [Acessar o editor online (GitHub Pages)](https://lucasscheere.github.io/open-gt1-web-editor/)  
 > `JavaScript` · `Web MIDI` · `GitHub Pages` · `Open Source`
 
 ---
+
 
 ### [pyqcc](https://github.com/Lucasscheere/pyqcc)
 
